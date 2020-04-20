@@ -7,4 +7,4 @@
 ## Navigation examples
 [Navigate to EUE repositories](EUE-Home)
 
-[Navigate to APM repositpories](https://github.com/Aternity?q=APM)
+[Navigate to APM repositories](https://github.com/Aternity?q=APM)
